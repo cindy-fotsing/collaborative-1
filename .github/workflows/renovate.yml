@@ -2,7 +2,7 @@ name: Renovate
 
 on:
   schedule:
-    - cron: '0 * * * *'   # every hour
+    - cron: '0 * * * 2'   # every hour, every tuesday
   workflow_dispatch:       
 
 jobs:
